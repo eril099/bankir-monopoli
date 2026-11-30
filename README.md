@@ -43,9 +43,27 @@ Prasyarat: JDK 17+ dan Android SDK (platform 36). Buka proyek di Android Studio,
 
 APK debug ada di `app/build/outputs/apk/debug/app-debug.apk`.
 
+### Build rilis
+
 Build rilis membaca kunci tanda tangan dari variabel lingkungan `KEYSTORE_PATH`, `STORE_PASSWORD`, dan
 `KEY_PASSWORD` (lihat `app/build.gradle.kts`). **Jangan pernah meng-commit file kunci (`*.jks`) atau
-kata sandinya.**
+kata sandinya**, dan cadangkan file kuncinya — tanpa kunci yang sama, pembaruan tidak bisa dipasang di
+atas versi lama.
+
+1. Buat kunci sekali saja (simpan di luar folder proyek):
+
+   ```powershell
+   keytool -genkeypair -v -keystore $env:USERPROFILE\keystores\bankir-monopoli-upload.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
+   ```
+
+2. Build APK rilis (kata sandi diminta saat skrip berjalan):
+
+   ```powershell
+   .\scripts\build-release.ps1
+   ```
+
+   Hasilnya: `app/build/outputs/apk/release/app-release.apk`. Naikkan `versionCode` & `versionName`
+   di `app/build.gradle.kts` untuk setiap rilis baru.
 
 ## Struktur kode
 
