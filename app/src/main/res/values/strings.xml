@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Bankir Monopoli</string>
+    <string name="nav_dashboard">Dasbor</string>
+    <string name="nav_history">Histori</string>
+    <string name="action_new_transaction">Catat Transaksi</string>
+    <string name="action_new_game">Permainan Baru</string>
+    <string name="action_undo">Batalkan Terakhir</string>
+    <string name="label_free_parking_pot">Pot Parkir Bebas</string>
+    <string name="label_claim_pot">Klaim Pot</string>
+    <string name="label_pass_start">+Start ($200)</string>
+</resources>

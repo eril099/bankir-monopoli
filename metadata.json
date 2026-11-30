@@ -1,0 +1,6 @@
+{
+  "name": "Bankir Monopoli",
+  "description": "Aplikasi bankir offline untuk menghitung saldo pemain, pot Parkir Bebas, denda penjara, dan histori transaksi Monopoli secara otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
